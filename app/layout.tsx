@@ -22,6 +22,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* GitHub Pages cannot set response headers, so security policy is delivered via meta tags.
+            'unsafe-inline' scripts are required by Next.js static-export hydration and next-themes. */}
+        <meta httpEquiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://avatars.githubusercontent.com; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
+      </head>
       <body className={cn(inter.className, "antialiased")}>
         <ThemeProvider
           attribute="class"
