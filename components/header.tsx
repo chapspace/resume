@@ -26,6 +26,7 @@ export function Header({ personal }: { personal: ResumeData["personal"] }) {
           <Link
             href={`https://github.com/${personal.social.github}`}
             target="_blank"
+            rel="noopener noreferrer"
           >
             <Button variant="ghost" size="icon">
               <Github className="h-5 w-5" />
@@ -34,6 +35,7 @@ export function Header({ personal }: { personal: ResumeData["personal"] }) {
           <Link
             href={`https://linkedin.com/in/${personal.social.linkedin}`}
             target="_blank"
+            rel="noopener noreferrer"
           >
             <Button variant="ghost" size="icon">
               <Linkedin className="h-5 w-5" />
@@ -42,6 +44,7 @@ export function Header({ personal }: { personal: ResumeData["personal"] }) {
           <Link
             href={`https://twitter.com/${personal.social.twitter}`}
             target="_blank"
+            rel="noopener noreferrer"
           >
             <Button variant="ghost" size="icon">
               <Twitter className="h-5 w-5" />
