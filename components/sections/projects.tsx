@@ -21,7 +21,7 @@ export function Projects({ projects }: { projects: ResumeData['projects'] }) {
             >
               <div className="flex items-start justify-between gap-4">
                 <h3 className="text-xl font-semibold">{project.name}</h3>
-                <Link href={project.link} target="_blank" className="text-muted-foreground hover:text-primary">
+                <Link href={project.link} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">
                   <ExternalLink className="h-5 w-5" />
                 </Link>
               </div>
