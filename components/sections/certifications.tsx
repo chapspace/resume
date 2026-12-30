@@ -28,6 +28,7 @@ export function Certifications({ certifications }: { certifications: ResumeData[
                   <Link 
                     href={cert.link} 
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-primary hover:underline mt-4"
                   >
                     View Certificate
